@@ -1,0 +1,30 @@
+# Local environment and credentials for the outer repository
+/.env
+/.env.*
+!/.env.example
+
+# macOS
+**/.DS_Store
+
+# Python
+**/__pycache__/
+*.py[cod]
+**/*.egg-info/
+**/.venv/
+**/venv/
+
+# Build and test output
+**/build/
+**/dist/
+**/htmlcov/
+**/.coverage
+
+# AWS tooling
+**/.aws-sam/
+
+# Editors
+**/.idea/
+**/.vscode/
+
+# Satellite-Collision-Detection/ is a nested Git repository; its files
+# are governed by that repository's own .gitignore, not this one.
